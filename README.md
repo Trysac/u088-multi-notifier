@@ -1,7 +1,6 @@
 # multi-notifier
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-multi-notifier)](https://pypi.org/project/trysac-multi-notifier/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-multi-notifier)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u088-multi-notifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u088-multi-notifier/actions/workflows/ci.yml)
 
 Send one notification to ntfy, Telegram and Standard Webhooks endpoints through a typed interface with bounded retries, secret-safe errors and an in-memory fake transport.
@@ -12,10 +11,12 @@ Small automation scripts each grow their own Telegram or webhook code, with no r
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-multi-notifier
+pip install "git+https://github.com/Trysac/u088-multi-notifier"
 # or
-uv add trysac-multi-notifier
+uv add "git+https://github.com/Trysac/u088-multi-notifier"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
