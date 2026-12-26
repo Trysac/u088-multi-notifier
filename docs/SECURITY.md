@@ -19,6 +19,6 @@ Not defended:
 - Secrets passed as plain strings remain in memory and in the caller's source code; the library does not read secrets from a vault or environment.
 - Webhook replay protection is the receiver's responsibility; the library sends a timestamp and a unique id but does not check responses.
 - Retries resend the same payload; a server that accepted a request but timed out may receive a duplicate notification.
-- Supply chain: mitigated by having no runtime dependencies, Dependabot weekly updates, actions pinned to major versions and minimal workflow permissions; `gitleaks` scans locally and in CI.
+- Supply chain: mitigated by having no runtime dependencies, actions pinned to major versions and minimal workflow permissions; `gitleaks` scans locally and in CI.
 
 To report a vulnerability, see [SECURITY.md](../SECURITY.md).
